@@ -37,7 +37,7 @@ Real-Time Monitoring System for Rideau Canal Skateway
 
 ## Video Demonstration
 
-- YouTube Video: To be added after recording.
+- YouTube Video: https://youtu.be/w5K4m857MDk
 - Visibility: Unlisted
 - Maximum duration: 10 minutes
 

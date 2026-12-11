@@ -199,7 +199,7 @@ Cosmos DB credentials are configured using App Service environment variables ins
 
 ## 8. Video Demonstration
 
-YouTube video: To be added after recording.
+YouTube video: https://youtu.be/w5K4m857MDk
 
 ## 9. Setup Instructions
 
